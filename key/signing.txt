@@ -1,0 +1,6 @@
+release {
+            storeFile file('ymmkyy.jks')
+            storePassword '123456'
+            keyAlias 'dhgtf'
+            keyPassword '123456'
+        }
